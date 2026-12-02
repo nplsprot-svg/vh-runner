@@ -34,7 +34,7 @@ concurrency:
 jobs:
   process-job:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     env:
       VH_APP_URL: ${{ secrets.VH_APP_URL }}
       WORKER_AUTH_SECRET: ${{ secrets.WORKER_AUTH_SECRET }}
